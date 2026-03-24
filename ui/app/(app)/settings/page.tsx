@@ -54,6 +54,7 @@ const API_PROVIDERS: ApiProvider[] = [
   { id: 'gemini', name: 'Gemini', free_tier: true },
   { id: 'claude', name: 'Claude', free_tier: false },
   { id: 'deepseek', name: 'DeepSeek', free_tier: false },
+  { id: 'nvidia', name: 'NVIDIA NIM', free_tier: true },
 ]
 
 export default function SettingsPage() {

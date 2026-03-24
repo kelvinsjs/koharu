@@ -217,6 +217,7 @@
     "gemini": "Gemini",
     "claude": "Claude",
     "deepseek": "DeepSeek",
+    "nvidia": "NVIDIA NIM",
     "unknown": "Provider"
   },
   "settings": {

@@ -47,7 +47,23 @@ pub const DEEPSEEK: ApiProviderInfo = ApiProviderInfo {
     }],
 };
 
-pub const ALL_API_PROVIDERS: &[&ApiProviderInfo] = &[&OPENAI, &GEMINI, &CLAUDE, &DEEPSEEK];
+pub const NVIDIA: ApiProviderInfo = ApiProviderInfo {
+    id: "nvidia",
+    name: "NVIDIA NIM",
+    models: &[
+        ApiModelInfo {
+            id: "mistralai/ministral-14b-instruct-2512",
+            name: "Mistral Ministral 14B Instruct 2512",
+        },
+        ApiModelInfo {
+            id: "qwen/qwen3.5-122b-a10b",
+            name: "Qwen 3.5 122B A10B",
+        },
+    ],
+};
+
+pub const ALL_API_PROVIDERS: &[&ApiProviderInfo] =
+    &[&OPENAI, &GEMINI, &CLAUDE, &DEEPSEEK, &NVIDIA];
 
 /// Parse a namespaced model ID like `"openai:gpt-5-mini"` into its provider
 /// and model-id parts. Returns `None` if the ID is not in the expected format
