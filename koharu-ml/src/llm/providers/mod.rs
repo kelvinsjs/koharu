@@ -9,6 +9,7 @@ use crate::llm::Language;
 pub mod claude;
 pub mod deepseek;
 pub mod gemini;
+pub mod nvidia;
 pub mod openai;
 pub mod openai_compatible;
 
@@ -102,6 +103,9 @@ pub fn build_provider(
         }),
         "deepseek" => Box::new(deepseek::DeepSeekProvider {
             api_key: required_api_key("deepseek")?,
+        }),
+        "nvidia" => Box::new(nvidia::NvidiaProvider {
+            api_key: required_api_key("nvidia")?,
         }),
         "openai-compatible" => Box::new(openai_compatible::OpenAiCompatibleProvider {
             base_url: base_url
